@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vihan TechLife Mobile Care</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-mobile-alt"></i></span>
+      <span class="logo-text">Vihan <span class="accent">TechLife</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#team" class="nav-link">Team</a></li>
+      <li><a href="#reviews" class="nav-link">Reviews</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <a href="login.html" class="btn-nav">Login</a>
+      <a href="signup.html" class="btn-nav btn-nav-primary">Sign Up</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Trusted Mobile Repair Experts</span>
+      </div>
+      <h1 class="hero-title">
+        We Fix Your<br />
+        <span class="gradient-text">Broken Devices</span><br />
+        Like New
+      </h1>
+      <p class="hero-desc">Professional mobile repair services with genuine parts, fast turnaround, and warranty on every repair. Your device is in expert hands.</p>
+      <div class="hero-cta">
+        <a href="#services" class="btn btn-primary">
+          <i class="fas fa-tools"></i> Our Services
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <i class="fas fa-phone"></i> Book Repair
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="5000">0</span><span>+</span>
+          <span class="stat-label">Devices Fixed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="4800">0</span><span>+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="6">0</span><span>+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-mockup">
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <div class="screen-content">
+              <div class="screen-icon"><i class="fas fa-check-circle"></i></div>
+              <p>Repair Complete!</p>
+              <span>Your device is ready</span>
+            </div>
+          </div>
+          <div class="phone-notch"></div>
+        </div>
+        <div class="phone-glow"></div>
+        <div class="floating-badge fb-1"><i class="fas fa-shield-alt"></i> Warranty</div>
+        <div class="floating-badge fb-2"><i class="fas fa-bolt"></i> Fast Fix</div>
+        <div class="floating-badge fb-3"><i class="fas fa-star"></i> 4.9★</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">About Us</span>
+      <h2 class="section-title">Why Choose <span class="accent">Vihan TechLife?</span></h2>
+      <p class="section-desc">We combine technical expertise with genuine care for your devices. Every repair is handled with precision and backed by our quality guarantee.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <div class="about-img-card">
+          <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=600&q=80" alt="Mobile Repair Expert" loading="lazy" />
+          <div class="about-img-badge">
+            <i class="fas fa-award"></i>
+            <span>ISO Certified</span>
+          </div>
+        </div>
+        <div class="about-img-card about-img-card-2">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Repair Workshop" loading="lazy" />
+        </div>
+        <div class="experience-badge">
+          <span class="exp-num">6+</span>
+          <span class="exp-text">Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <h3>Your Trusted Mobile Repair Partner in the City</h3>
+        <p>At Vihan TechLife Mobile Care, we've been restoring devices to their full potential since 2018. Our certified technicians use only genuine parts and industry-leading tools to ensure every repair meets the highest standards.</p>
+        <p>From cracked screens to water damage, we handle it all with transparency, speed, and a satisfaction guarantee. No hidden costs, no unnecessary delays — just honest, expert repairs.</p>
+        <div class="about-features">
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+            <div>
+              <h4>Certified Technicians</h4>
+              <p>Our team holds manufacturer certifications for top brands.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Same-Day Service</h4>
+              <p>Most repairs completed within 1–3 hours on the same day.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+            <div>
+              <h4>90-Day Warranty</h4>
+              <p>Every repair comes with a comprehensive 90-day warranty.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-rupee-sign"></i></div>
+            <div>
+              <h4>Transparent Pricing</h4>
+              <p>Upfront quotes, no hidden charges, ever.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-title">Our <span class="accent">Repair Services</span></h2>
+      <p class="section-desc">Comprehensive mobile repair solutions using genuine parts and expert hands.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-aos="fade-up" data-delay="0">
+        <div class="service-icon-wrap">
+          <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
+        </div>
+        <h3>Screen Repair</h3>
+        <p>Cracked, shattered, or unresponsive display? We replace screens with original OEM parts for a factory-fresh look and feel.</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> LCD & AMOLED displays</li>
+          <li><i class="fas fa-check"></i> Touch sensitivity restored</li>
+          <li><i class="fas fa-check"></i> Same-day service</li>
+        </ul>
+        <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-delay="100">
+        <div class="service-icon-wrap">
+          <div class="service-icon"><i class="fas fa-battery-three-quarters"></i></div>
+        </div>
+        <h3>Battery Replacement</h3>
+        <p>Swelling battery or rapid drain? We replace with high-capacity genuine batteries to restore your phone's full-day endurance.</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> 100% capacity cells</li>
+          <li><i class="fas fa-check"></i> All major brands covered</li>
+          <li><i class="fas fa-check"></i> 45-minute turnaround</li>
+        </ul>
+        <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card featured" data-aos="fade-up" data-delay="200">
+        <div class="featured-tag">Most Popular</div>
+        <div class="service-icon-wrap">
+          <div class="service-icon"><i class="fas fa-plug"></i></div>
+        </div>
+        <h3>Charging Port Repair</h3>
+        <p>Not charging or loose connector? We clean, repair, or replace charging ports to get your device powered up reliably again.</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> USB-C / Lightning / Micro</li>
+          <li><i class="fas fa-check"></i> Deep cleaning service</li>
+          <li><i class="fas fa-check"></i> Port replacement</li>
+        </ul>
+        <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-delay="300">
+        <div class="service-icon-wrap">
+          <div class="service-icon"><i class="fas fa-droplet"></i></div>
+        </div>
+        <h3>Water Damage Repair</h3>
+        <p>Dropped your phone in water? Our ultrasonic cleaning and component-level repair process rescues water-damaged devices.</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> Ultrasonic cleaning</li>
+          <li><i class="fas fa-check"></i> Corrosion treatment</li>
+          <li><i class="fas fa-check"></i> Board-level repair</li>
+        </ul>
+        <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-delay="400">
+        <div class="service-icon-wrap">
+          <div class="service-icon"><i class="fas fa-camera"></i></div>
+        </div>
+        <h3>Camera Repair</h3>
+        <p>Blurry, black, or broken camera? We replace camera modules for crystal-clear photos and videos again.</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> Front & rear cameras</li>
+          <li><i class="fas fa-check"></i> OIS module repair</li>
+          <li><i class="fas fa-check"></i> Lens replacement</li>
+        </ul>
+        <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-delay="500">
+        <div class="service-icon-wrap">
+          <div class="service-icon"><i class="fas fa-headphones"></i></div>
+        </div>
+        <h3>Mobile Accessories</h3>
+        <p>Premium cases, tempered glass, chargers, earphones, and more — quality accessories to protect and enhance your device.</p>
+        <ul class="service-features">
+          <li><i class="fas fa-check"></i> All major brands</li>
+          <li><i class="fas fa-check"></i> Best price guaranteed</li>
+          <li><i class="fas fa-check"></i> In-store & online</li>
+        </ul>
+        <a href="#contact" class="service-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section class="pricing section" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Transparent Pricing</span>
+      <h2 class="section-title">Simple <span class="accent">Repair Packages</span></h2>
+      <p class="section-desc">Affordable, clear pricing with no hidden fees. Pick a plan or get a custom quote.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="pricing-icon"><i class="fas fa-wrench"></i></div>
+        <h3>Basic Fix</h3>
+        <div class="pricing-amount"><span class="currency">₹</span><span class="price">499</span></div>
+        <p class="pricing-desc">Minor repairs & quick fixes</p>
+        <ul class="pricing-list">
+          <li><i class="fas fa-check"></i> Charging port cleaning</li>
+          <li><i class="fas fa-check"></i> Speaker/mic cleaning</li>
+          <li><i class="fas fa-check"></i> Software troubleshoot</li>
+          <li><i class="fas fa-check"></i> 30-day warranty</li>
+          <li class="disabled"><i class="fas fa-times"></i> Hardware replacement</li>
+          <li class="disabled"><i class="fas fa-times"></i> Water damage treatment</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Book Now</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="popular-badge">Best Value</div>
+        <div class="pricing-icon"><i class="fas fa-tools"></i></div>
+        <h3>Standard Repair</h3>
+        <div class="pricing-amount"><span class="currency">₹</span><span class="price">999</span></div>
+        <p class="pricing-desc">Most common repairs covered</p>
+        <ul class="pricing-list">
+          <li><i class="fas fa-check"></i> Screen replacement</li>
+          <li><i class="fas fa-check"></i> Battery replacement</li>
+          <li><i class="fas fa-check"></i> Charging port repair</li>
+          <li><i class="fas fa-check"></i> 90-day warranty</li>
+          <li><i class="fas fa-check"></i> Free diagnostic</li>
+          <li class="disabled"><i class="fas fa-times"></i> Water damage treatment</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Book Now</a>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-icon"><i class="fas fa-star"></i></div>
+        <h3>Premium Care</h3>
+        <div class="pricing-amount"><span class="currency">₹</span><span class="price">1999</span></div>
+        <p class="pricing-desc">Full-service repair & treatment</p>
+        <ul class="pricing-list">
+          <li><i class="fas fa-check"></i> All Standard features</li>
+          <li><i class="fas fa-check"></i> Water damage repair</li>
+          <li><i class="fas fa-check"></i> Camera module repair</li>
+          <li><i class="fas fa-check"></i> 180-day warranty</li>
+          <li><i class="fas fa-check"></i> Priority service</li>
+          <li><i class="fas fa-check"></i> Free accessories</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Book Now</a>
+      </div>
+    </div>
+    <p class="pricing-note"><i class="fas fa-info-circle"></i> Prices may vary by device model. Contact us for an exact quote.</p>
+  </div>
+</section>
+
+<!-- TEAM SECTION -->
+<section class="team section" id="team">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Meet Our Experts</span>
+      <h2 class="section-title">The <span class="accent">Dream Team</span></h2>
+      <p class="section-desc">Certified professionals passionate about bringing your devices back to life.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80" alt="Vihan - Owner" loading="lazy" />
+          <div class="team-social">
+            <a href="mailto:vihan1905@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h3>Vihan</h3>
+          <span class="team-role">Founder & Lead Technician</span>
+          <p>6+ years of mobile repair expertise. Certified by Samsung, Apple, and OnePlus service academies.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=300&q=80" alt="Rohan - Senior Technician" loading="lazy" />
+          <div class="team-social">
+            <a href="#"><i class="fas fa-envelope"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h3>Rohan Mehta</h3>
+          <span class="team-role">Senior Hardware Technician</span>
+          <p>Specialist in board-level repairs, water damage treatment, and micro-soldering for all flagship devices.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80" alt="Arjun - Software Tech" loading="lazy" />
+          <div class="team-social">
+            <a href="#"><i class="fas fa-envelope"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h3>Arjun Reddy</h3>
+          <span class="team-role">Software & Diagnostics Expert</span>
+          <p>Expert in software flashing, data recovery, diagnostics, and resolving firmware-related issues.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&q=80" alt="Priya - Customer Relations" loading="lazy" />
+          <div class="team-social">
+            <a href="#"><i class="fas fa-envelope"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h3>Priya Sharma</h3>
+          <span class="team-role">Customer Relations Manager</span>
+          <p>Ensures every customer experience is smooth, transparent, and exceeds expectations from drop-off to pickup.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Customer Reviews</span>
+      <h2 class="section-title">What Our <span class="accent">Customers Say</span></h2>
+      <p class="section-desc">Real stories from real customers who trusted us with their devices.</p>
+    </div>
+    <div class="reviews-slider-wrap">
+      <div class="reviews-slider" id="reviewsSlider">
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">"My iPhone screen was completely shattered. Vihan TechLife replaced it in just 2 hours with an original part. The screen looks and feels brand new. Absolutely impressed!"</p>
+          <div class="reviewer">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ananya K." />
+            <div>
+              <strong>Ananya K.</strong>
+              <span>iPhone 14 Pro User</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">"My Samsung S23 had water damage after I dropped it in a pool. I thought it was gone. The team performed a miracle — fully functional with all data intact. Worth every rupee!"</p>
+          <div class="reviewer">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul V." />
+            <div>
+              <strong>Rahul V.</strong>
+              <span>Samsung S23 Ultra User</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="review-text">"Battery was draining in 3 hours. Got it replaced for a very fair price. Now my OnePlus 11 easily lasts a full day. Great service, honest pricing, friendly staff!"</p>
+          <div class="reviewer">
+            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Karthik M." />
+            <div>
+              <strong>Karthik M.</strong>
+              <span>OnePlus 11 User</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">"Camera on my Pixel 7 stopped working. Vihan's team diagnosed it in minutes and fixed it in an hour. The camera is now sharper than ever. Highly recommend this place!"</p>
+          <div class="reviewer">
+            <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Meera S." />
+            <div>
+              <strong>Meera S.</strong>
+              <span>Google Pixel 7 User</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">"Charging port was completely dead. They fixed it in 30 minutes at a very affordable rate. No waiting, no hassle. The team is very professional and explains everything clearly."</p>
+          <div class="reviewer">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Suresh P." />
+            <div>
+              <strong>Suresh P.</strong>
+              <span>Realme GT2 Pro User</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section class="gallery section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Our Work</span>
+      <h2 class="section-title">Repair <span class="accent">Gallery</span></h2>
+      <p class="section-desc">A glimpse into our workshop and the devices we've restored.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item large">
+        <img src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31?w=800&q=80" alt="Screen Repair" loading="lazy" />
+        <div class="gallery-overlay"><span>Screen Repair</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&q=80" alt="Battery Service" loading="lazy" />
+        <div class="gallery-overlay"><span>Battery Service</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=400&q=80" alt="Repair Lab" loading="lazy" />
+        <div class="gallery-overlay"><span>Our Lab</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80" alt="PCB Repair" loading="lazy" />
+        <div class="gallery-overlay"><span>PCB Repair</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1512756290469-ec264b7fbf87?w=400&q=80" alt="Accessories" loading="lazy" />
+        <div class="gallery-overlay"><span>Accessories</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1630959305198-b7d0e4b0de0d?w=400&q=80" alt="Camera Repair" loading="lazy" />
+        <div class="gallery-overlay"><span>Camera Repair</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Got Questions?</span>
+      <h2 class="section-title">Frequently Asked <span class="accent">Questions</span></h2>
+    </div>
+    <div class="faq-container">
+      <div class="faq-item">
+        <button class="faq-question">
+          How long does a typical repair take?
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-answer">
+          <p>Most common repairs like screen replacements and battery swaps are completed within 1–3 hours. Complex repairs such as water damage treatment or board-level soldering may take 24–48 hours. We always provide an estimated turnaround time upfront.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you use original / genuine parts?
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. We use OEM (Original Equipment Manufacturer) or premium-grade compatible parts for all repairs. We never compromise on part quality, and our technicians will inform you of all options available for your device model.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          What warranty do you offer on repairs?
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-answer">
+          <p>All repairs come with a warranty ranging from 30 to 180 days depending on the service type. Our Standard Repair package includes a 90-day warranty, and our Premium Care package includes a 180-day warranty on all parts and labor.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Is my data safe during a repair?
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-answer">
+          <p>Absolutely. We never access your personal data. For repairs requiring a factory reset, we will always inform you beforehand and help you back up your data. Your privacy is our highest priority.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Can you repair water-damaged phones that no longer turn on?
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, in many cases we can. Our water damage recovery process involves ultrasonic cleaning, corrosion removal, and component-level diagnosis. Success rates are higher when the device is brought in quickly after water exposure. We offer a free diagnostic for water-damaged phones.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you offer home pickup and delivery?
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-answer">
+          <p>Currently we offer in-store service. However, we're working on launching a doorstep pickup and delivery service soon. Stay tuned to our website for updates, or contact us directly to check availability in your area.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Book a <span class="accent">Repair Today</span></h2>
+      <p class="section-desc">Fill out the form and we'll get back to you within a few hours.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-info-card">
+          <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Visit Us</h4>
+            <p>Shop 12, TechHub Plaza, MG Road, Bengaluru, Karnataka 560001</p>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <h4>Call Us</h4>
+            <p><a href="tel:+916304810768">+91 6304810768</a></p>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email Us</h4>
+            <p><a href="mailto:vihan1905@gmail.com">vihan1905@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <div class="ci-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <h4>Working Hours</h4>
+            <p>Mon–Sat: 9:00 AM – 8:00 PM<br />Sunday: 10:00 AM – 5:00 PM</p>
+          </div>
+        </div>
+        <div class="contact-social">
+          <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cName">Full Name</label>
+              <input type="text" id="cName" placeholder="Your full name" required />
+              <span class="form-error" id="cNameErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="cPhone">Phone Number</label>
+              <input type="tel" id="cPhone" placeholder="+91 XXXXX XXXXX" required />
+              <span class="form-error" id="cPhoneErr"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cEmail">Email Address</label>
+            <input type="email" id="cEmail" placeholder="your@email.com" required />
+            <span class="form-error" id="cEmailErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="cDevice">Device Model</label>
+            <input type="text" id="cDevice" placeholder="e.g. Samsung Galaxy S23" required />
+          </div>
+          <div class="form-group">
+            <label for="cService">Service Required</label>
+            <select id="cService" required>
+              <option value="">Select a service</option>
+              <option>Screen Repair</option>
+              <option>Battery Replacement</option>
+              <option>Charging Port Repair</option>
+              <option>Water Damage Repair</option>
+              <option>Camera Repair</option>
+              <option>Mobile Accessories</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" rows="4" placeholder="Describe your issue in detail..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! We'll contact you shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon"><i class="fas fa-mobile-alt"></i></span>
+            <span class="logo-text">Vihan <span class="accent">TechLife</span></span>
+          </a>
+          <p>Your trusted partner for professional mobile repair services. Quality, speed, and transparency — always.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Screen Repair</a></li>
+            <li><a href="#services">Battery Replacement</a></li>
+            <li><a href="#services">Charging Port Repair</a></li>
+            <li><a href="#services">Water Damage Repair</a></li>
+            <li><a href="#services">Camera Repair</a></li>
+            <li><a href="#services">Mobile Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> Shop 12, TechHub Plaza, MG Road, Bengaluru 560001</li>
+            <li><i class="fas fa-phone-alt"></i> <a href="tel:+916304810768">+91 6304810768</a></li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:vihan1905@gmail.com">vihan1905@gmail.com</a></li>
+            <li><i class="fas fa-clock"></i> Mon–Sat: 9AM–8PM</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2024 Vihan TechLife Mobile Care. All rights reserved.</p>
+      <p>Designed with <i class="fas fa-heart" style="color: var(--accent)"></i> by Vihan</p>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

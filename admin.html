@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — Vihan TechLife</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="admin-body">
+
+<!-- ADMIN SIDEBAR -->
+<aside class="admin-sidebar" id="adminSidebar">
+  <div class="sidebar-logo">
+    <span class="logo-icon"><i class="fas fa-mobile-alt"></i></span>
+    <span class="logo-text">Vihan <span class="accent">TechLife</span></span>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="sidebar-section-label">Main</div>
+    <a href="#" class="sidebar-link active" data-page="dashboard">
+      <i class="fas fa-chart-pie"></i> <span>Dashboard</span>
+    </a>
+    <a href="#" class="sidebar-link" data-page="bookings">
+      <i class="fas fa-calendar-check"></i> <span>Bookings</span>
+      <span class="sidebar-badge">12</span>
+    </a>
+    <a href="#" class="sidebar-link" data-page="customers">
+      <i class="fas fa-users"></i> <span>Customers</span>
+    </a>
+    <a href="#" class="sidebar-link" data-page="services">
+      <i class="fas fa-tools"></i> <span>Services</span>
+    </a>
+    <div class="sidebar-section-label">Content</div>
+    <a href="#" class="sidebar-link" data-page="reviews">
+      <i class="fas fa-star"></i> <span>Reviews</span>
+      <span class="sidebar-badge new">3</span>
+    </a>
+    <a href="#" class="sidebar-link" data-page="gallery">
+      <i class="fas fa-images"></i> <span>Gallery</span>
+    </a>
+    <div class="sidebar-section-label">System</div>
+    <a href="#" class="sidebar-link" data-page="settings">
+      <i class="fas fa-cog"></i> <span>Settings</span>
+    </a>
+    <a href="index.html" class="sidebar-link">
+      <i class="fas fa-external-link-alt"></i> <span>View Site</span>
+    </a>
+    <a href="login.html" class="sidebar-link sidebar-logout">
+      <i class="fas fa-sign-out-alt"></i> <span>Logout</span>
+    </a>
+  </nav>
+</aside>
+
+<!-- ADMIN MAIN -->
+<div class="admin-main" id="adminMain">
+
+  <!-- ADMIN TOPBAR -->
+  <header class="admin-topbar">
+    <button class="sidebar-toggle" id="sidebarToggle">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="topbar-search">
+      <i class="fas fa-search"></i>
+      <input type="text" placeholder="Search..." />
+    </div>
+    <div class="topbar-actions">
+      <button class="theme-toggle" id="adminThemeToggle"><i class="fas fa-sun" id="adminThemeIcon"></i></button>
+      <button class="topbar-notif">
+        <i class="fas fa-bell"></i>
+        <span class="notif-badge">5</span>
+      </button>
+      <div class="topbar-user">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Admin" />
+        <div>
+          <span class="user-name">Vihan</span>
+          <span class="user-role">Administrator</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- DASHBOARD PAGE -->
+  <div class="admin-page active" id="page-dashboard">
+    <div class="admin-page-header">
+      <h1>Dashboard Overview</h1>
+      <span>Welcome back, Vihan 👋</span>
+    </div>
+
+    <!-- STAT CARDS -->
+    <div class="dash-stats">
+      <div class="dash-card" style="--card-color: var(--accent)">
+        <div class="dash-card-icon"><i class="fas fa-calendar-check"></i></div>
+        <div class="dash-card-info">
+          <span class="dash-card-label">Total Bookings</span>
+          <span class="dash-card-value counter" data-count="284">0</span>
+          <span class="dash-card-change up"><i class="fas fa-arrow-up"></i> 12% this month</span>
+        </div>
+        <div class="dash-card-chart">
+          <div class="mini-chart">
+            <div class="bar" style="height:40%"></div>
+            <div class="bar" style="height:60%"></div>
+            <div class="bar" style="height:45%"></div>
+            <div class="bar" style="height:75%"></div>
+            <div class="bar" style="height:55%"></div>
+            <div class="bar" style="height:90%"></div>
+            <div class="bar active" style="height:80%"></div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-card" style="--card-color: #22c55e">
+        <div class="dash-card-icon"><i class="fas fa-users"></i></div>
+        <div class="dash-card-info">
+          <span class="dash-card-label">Total Customers</span>
+          <span class="dash-card-value counter" data-count="1847">0</span>
+          <span class="dash-card-change up"><i class="fas fa-arrow-up"></i> 8% this month</span>
+        </div>
+        <div class="dash-card-chart">
+          <div class="mini-chart">
+            <div class="bar" style="height:30%"></div>
+            <div class="bar" style="height:50%"></div>
+            <div class="bar" style="height:65%"></div>
+            <div class="bar" style="height:55%"></div>
+            <div class="bar" style="height:80%"></div>
+            <div class="bar" style="height:70%"></div>
+            <div class="bar active" style="height:95%"></div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-card" style="--card-color: #f59e0b">
+        <div class="dash-card-icon"><i class="fas fa-rupee-sign"></i></div>
+        <div class="dash-card-info">
+          <span class="dash-card-label">Monthly Revenue</span>
+          <span class="dash-card-value">₹<span class="counter" data-count="84500">0</span></span>
+          <span class="dash-card-change up"><i class="fas fa-arrow-up"></i> 20% vs last month</span>
+        </div>
+        <div class="dash-card-chart">
+          <div class="mini-chart">
+            <div class="bar" style="height:55%"></div>
+            <div class="bar" style="height:70%"></div>
+            <div class="bar" style="height:50%"></div>
+            <div class="bar" style="height:85%"></div>
+            <div class="bar" style="height:60%"></div>
+            <div class="bar" style="height:78%"></div>
+            <div class="bar active" style="height:100%"></div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-card" style="--card-color: #8b5cf6">
+        <div class="dash-card-icon"><i class="fas fa-star"></i></div>
+        <div class="dash-card-info">
+          <span class="dash-card-label">Avg Rating</span>
+          <span class="dash-card-value">4.9 <i class="fas fa-star" style="font-size:.9rem;color:#f59e0b"></i></span>
+          <span class="dash-card-change up"><i class="fas fa-arrow-up"></i> 0.1 this month</span>
+        </div>
+        <div class="dash-card-chart">
+          <div class="mini-chart">
+            <div class="bar" style="height:90%"></div>
+            <div class="bar" style="height:88%"></div>
+            <div class="bar" style="height:95%"></div>
+            <div class="bar" style="height:92%"></div>
+            <div class="bar" style="height:98%"></div>
+            <div class="bar" style="height:95%"></div>
+            <div class="bar active" style="height:100%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RECENT BOOKINGS TABLE -->
+    <div class="admin-content-grid">
+      <div class="admin-table-wrap">
+        <div class="table-header">
+          <h3>Recent Bookings</h3>
+          <button class="btn btn-sm">View All</button>
+        </div>
+        <div class="table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>#ID</th>
+                <th>Customer</th>
+                <th>Device</th>
+                <th>Service</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="id-tag">#B284</span></td>
+                <td><div class="table-user"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="" /><span>Ananya K.</span></div></td>
+                <td>iPhone 14 Pro</td>
+                <td>Screen Repair</td>
+                <td>Dec 20, 2024</td>
+                <td>₹2,499</td>
+                <td><span class="status-badge completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td><span class="id-tag">#B283</span></td>
+                <td><div class="table-user"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" /><span>Rahul V.</span></div></td>
+                <td>Samsung S23</td>
+                <td>Water Damage</td>
+                <td>Dec 19, 2024</td>
+                <td>₹1,999</td>
+                <td><span class="status-badge in-progress">In Progress</span></td>
+              </tr>
+              <tr>
+                <td><span class="id-tag">#B282</span></td>
+                <td><div class="table-user"><img src="https://randomuser.me/api/portraits/men/67.jpg" alt="" /><span>Karthik M.</span></div></td>
+                <td>OnePlus 11</td>
+                <td>Battery Replace</td>
+                <td>Dec 19, 2024</td>
+                <td>₹999</td>
+                <td><span class="status-badge completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td><span class="id-tag">#B281</span></td>
+                <td><div class="table-user"><img src="https://randomuser.me/api/portraits/women/12.jpg" alt="" /><span>Meera S.</span></div></td>
+                <td>Google Pixel 7</td>
+                <td>Camera Repair</td>
+                <td>Dec 18, 2024</td>
+                <td>₹1,499</td>
+                <td><span class="status-badge pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td><span class="id-tag">#B280</span></td>
+                <td><div class="table-user"><img src="https://randomuser.me/api/portraits/men/45.jpg" alt="" /><span>Suresh P.</span></div></td>
+                <td>Realme GT2</td>
+                <td>Port Repair</td>
+                <td>Dec 18, 2024</td>
+                <td>₹499</td>
+                <td><span class="status-badge completed">Completed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- SIDE WIDGETS -->
+      <div class="admin-side-widgets">
+        <!-- SERVICE BREAKDOWN -->
+        <div class="widget-card">
+          <h3>Service Breakdown</h3>
+          <div class="service-breakdown">
+            <div class="sb-item">
+              <div class="sb-label"><span>Screen Repair</span><span>42%</span></div>
+              <div class="sb-bar"><div class="sb-fill" style="width:42%; background: var(--accent)"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span>Battery Replace</span><span>28%</span></div>
+              <div class="sb-bar"><div class="sb-fill" style="width:28%; background:#22c55e"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span>Charging Port</span><span>15%</span></div>
+              <div class="sb-bar"><div class="sb-fill" style="width:15%; background:#f59e0b"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span>Water Damage</span><span>10%</span></div>
+              <div class="sb-bar"><div class="sb-fill" style="width:10%; background:#8b5cf6"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span>Others</span><span>5%</span></div>
+              <div class="sb-bar"><div class="sb-fill" style="width:5%; background:#ef4444"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RECENT REVIEWS -->
+        <div class="widget-card">
+          <h3>Recent Reviews</h3>
+          <div class="recent-reviews">
+            <div class="rr-item">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="" />
+              <div class="rr-content">
+                <strong>Ananya K.</strong>
+                <div class="rr-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Amazing service, screen looks brand new!"</p>
+              </div>
+            </div>
+            <div class="rr-item">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" />
+              <div class="rr-content">
+                <strong>Rahul V.</strong>
+                <div class="rr-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Saved my water damaged S23!"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOKINGS PAGE -->
+  <div class="admin-page" id="page-bookings">
+    <div class="admin-page-header">
+      <h1>All Bookings</h1>
+      <button class="btn btn-primary"><i class="fas fa-plus"></i> New Booking</button>
+    </div>
+    <div class="admin-table-wrap">
+      <div class="table-filters">
+        <input type="text" placeholder="Search bookings..." class="table-search" />
+        <select class="table-filter-select">
+          <option>All Status</option>
+          <option>Pending</option>
+          <option>In Progress</option>
+          <option>Completed</option>
+        </select>
+      </div>
+      <div class="table-scroll">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>#ID</th><th>Customer</th><th>Phone</th><th>Device</th><th>Service</th><th>Date</th><th>Amount</th><th>Status</th><th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="id-tag">#B284</span></td><td>Ananya K.</td><td>+91 98765 43210</td><td>iPhone 14 Pro</td><td>Screen Repair</td><td>Dec 20</td><td>₹2,499</td><td><span class="status-badge completed">Completed</span></td><td><button class="action-btn edit"><i class="fas fa-edit"></i></button><button class="action-btn delete"><i class="fas fa-trash"></i></button></td></tr>
+            <tr><td><span class="id-tag">#B283</span></td><td>Rahul V.</td><td>+91 87654 32109</td><td>Samsung S23</td><td>Water Damage</td><td>Dec 19</td><td>₹1,999</td><td><span class="status-badge in-progress">In Progress</span></td><td><button class="action-btn edit"><i class="fas fa-edit"></i></button><button class="action-btn delete"><i class="fas fa-trash"></i></button></td></tr>
+            <tr><td><span class="id-tag">#B282</span></td><td>Karthik M.</td><td>+91 76543 21098</td><td>OnePlus 11</td><td>Battery Replace</td><td>Dec 19</td><td>₹999</td><td><span class="status-badge completed">Completed</span></td><td><button class="action-btn edit"><i class="fas fa-edit"></i></button><button class="action-btn delete"><i class="fas fa-trash"></i></button></td></tr>
+            <tr><td><span class="id-tag">#B281</span></td><td>Meera S.</td><td>+91 65432 10987</td><td>Pixel 7</td><td>Camera Repair</td><td>Dec 18</td><td>₹1,499</td><td><span class="status-badge pending">Pending</span></td><td><button class="action-btn edit"><i class="fas fa-edit"></i></button><button class="action-btn delete"><i class="fas fa-trash"></i></button></td></tr>
+            <tr><td><span class="id-tag">#B280</span></td><td>Suresh P.</td><td>+91 54321 09876</td><td>Realme GT2</td><td>Port Repair</td><td>Dec 18</td><td>₹499</td><td><span class="status-badge completed">Completed</span></td><td><button class="action-btn edit"><i class="fas fa-edit"></i></button><button class="action-btn delete"><i class="fas fa-trash"></i></button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOMERS PAGE -->
+  <div class="admin-page" id="page-customers">
+    <div class="admin-page-header">
+      <h1>Customers</h1>
+      <button class="btn btn-primary"><i class="fas fa-user-plus"></i> Add Customer</button>
+    </div>
+    <div class="customers-grid">
+      <div class="customer-card">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="" />
+        <div class="cc-info">
+          <h4>Ananya K.</h4>
+          <span>ananya@gmail.com</span>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="cc-stats">
+          <div><strong>3</strong><span>Repairs</span></div>
+          <div><strong>₹7,497</strong><span>Spent</span></div>
+        </div>
+        <span class="status-badge completed">Regular</span>
+      </div>
+      <div class="customer-card">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" />
+        <div class="cc-info">
+          <h4>Rahul V.</h4>
+          <span>rahulv@gmail.com</span>
+          <span>+91 87654 32109</span>
+        </div>
+        <div class="cc-stats">
+          <div><strong>1</strong><span>Repairs</span></div>
+          <div><strong>₹1,999</strong><span>Spent</span></div>
+        </div>
+        <span class="status-badge pending">New</span>
+      </div>
+      <div class="customer-card">
+        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="" />
+        <div class="cc-info">
+          <h4>Karthik M.</h4>
+          <span>karthik@gmail.com</span>
+          <span>+91 76543 21098</span>
+        </div>
+        <div class="cc-stats">
+          <div><strong>2</strong><span>Repairs</span></div>
+          <div><strong>₹2,998</strong><span>Spent</span></div>
+        </div>
+        <span class="status-badge completed">Regular</span>
+      </div>
+      <div class="customer-card">
+        <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="" />
+        <div class="cc-info">
+          <h4>Meera S.</h4>
+          <span>meera@gmail.com</span>
+          <span>+91 65432 10987</span>
+        </div>
+        <div class="cc-stats">
+          <div><strong>1</strong><span>Repairs</span></div>
+          <div><strong>₹1,499</strong><span>Spent</span></div>
+        </div>
+        <span class="status-badge in-progress">VIP</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES PAGE -->
+  <div class="admin-page" id="page-services">
+    <div class="admin-page-header">
+      <h1>Services Management</h1>
+      <button class="btn btn-primary"><i class="fas fa-plus"></i> Add Service</button>
+    </div>
+    <div class="services-admin-grid">
+      <div class="service-admin-card">
+        <div class="sac-icon"><i class="fas fa-mobile-screen-button"></i></div>
+        <div class="sac-info">
+          <h4>Screen Repair</h4>
+          <p>LCD & AMOLED replacement</p>
+          <div class="sac-stats"><span>42 completed this month</span><strong>₹2,499 avg</strong></div>
+        </div>
+        <div class="sac-actions">
+          <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+      </div>
+      <div class="service-admin-card">
+        <div class="sac-icon"><i class="fas fa-battery-three-quarters"></i></div>
+        <div class="sac-info">
+          <h4>Battery Replacement</h4>
+          <p>High-capacity genuine cells</p>
+          <div class="sac-stats"><span>28 completed this month</span><strong>₹999 avg</strong></div>
+        </div>
+        <div class="sac-actions">
+          <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+      </div>
+      <div class="service-admin-card">
+        <div class="sac-icon"><i class="fas fa-plug"></i></div>
+        <div class="sac-info">
+          <h4>Charging Port Repair</h4>
+          <p>USB-C, Lightning, Micro USB</p>
+          <div class="sac-stats"><span>15 completed this month</span><strong>₹799 avg</strong></div>
+        </div>
+        <div class="sac-actions">
+          <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+      </div>
+      <div class="service-admin-card">
+        <div class="sac-icon"><i class="fas fa-droplet"></i></div>
+        <div class="sac-info">
+          <h4>Water Damage Repair</h4>
+          <p>Ultrasonic cleaning & treatment</p>
+          <div class="sac-stats"><span>10 completed this month</span><strong>₹1,999 avg</strong></div>
+        </div>
+        <div class="sac-actions">
+          <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+      </div>
+      <div class="service-admin-card">
+        <div class="sac-icon"><i class="fas fa-camera"></i></div>
+        <div class="sac-info">
+          <h4>Camera Repair</h4>
+          <p>Front & rear module replacement</p>
+          <div class="sac-stats"><span>8 completed this month</span><strong>₹1,499 avg</strong></div>
+        </div>
+        <div class="sac-actions">
+          <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+      </div>
+      <div class="service-admin-card">
+        <div class="sac-icon"><i class="fas fa-headphones"></i></div>
+        <div class="sac-info">
+          <h4>Mobile Accessories</h4>
+          <p>Cases, glass, chargers & more</p>
+          <div class="sac-stats"><span>35 sold this month</span><strong>₹599 avg</strong></div>
+        </div>
+        <div class="sac-actions">
+          <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REVIEWS PAGE -->
+  <div class="admin-page" id="page-reviews">
+    <div class="admin-page-header">
+      <h1>Customer Reviews</h1>
+      <span class="avg-rating-badge"><i class="fas fa-star"></i> 4.9 avg rating</span>
+    </div>
+    <div class="reviews-admin-list">
+      <div class="review-admin-card">
+        <div class="rac-user">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="" />
+          <div>
+            <strong>Ananya K.</strong>
+            <span>Dec 20, 2024</span>
+          </div>
+        </div>
+        <div class="rac-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p>"My iPhone screen was completely shattered. They replaced it in 2 hours with an original part. Absolutely impressed!"</p>
+        <div class="rac-actions">
+          <span class="status-badge completed">Published</span>
+          <button class="action-btn delete"><i class="fas fa-trash"></i></button>
+        </div>
+      </div>
+      <div class="review-admin-card">
+        <div class="rac-user">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" />
+          <div>
+            <strong>Rahul V.</strong>
+            <span>Dec 19, 2024</span>
+          </div>
+        </div>
+        <div class="rac-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p>"Saved my water damaged S23. All data intact! Worth every rupee."</p>
+        <div class="rac-actions">
+          <span class="status-badge pending">Pending</span>
+          <button class="action-btn edit"><i class="fas fa-check"></i></button>
+          <button class="action-btn delete"><i class="fas fa-trash"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SETTINGS PAGE -->
+  <div class="admin-page" id="page-settings">
+    <div class="admin-page-header">
+      <h1>Settings</h1>
+    </div>
+    <div class="settings-grid">
+      <div class="settings-card">
+        <h3><i class="fas fa-store"></i> Shop Info</h3>
+        <div class="form-group">
+          <label>Shop Name</label>
+          <input type="text" value="Vihan TechLife Mobile Care" />
+        </div>
+        <div class="form-group">
+          <label>Owner Name</label>
+          <input type="text" value="Vihan" />
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" value="+91 6304810768" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" value="vihan1905@gmail.com" />
+        </div>
+        <button class="btn btn-primary">Save Changes</button>
+      </div>
+      <div class="settings-card">
+        <h3><i class="fas fa-bell"></i> Notifications</h3>
+        <div class="settings-toggle-row">
+          <span>New Booking Alerts</span>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+        <div class="settings-toggle-row">
+          <span>Customer Review Alerts</span>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+        <div class="settings-toggle-row">
+          <span>SMS Notifications</span>
+          <label class="toggle-switch"><input type="checkbox" /><span class="slider"></span></label>
+        </div>
+        <div class="settings-toggle-row">
+          <span>Email Reports</span>
+          <label class="toggle-switch"><input type="checkbox" checked /><span class="slider"></span></label>
+        </div>
+      </div>
+      <div class="settings-card">
+        <h3><i class="fas fa-lock"></i> Security</h3>
+        <div class="form-group">
+          <label>Current Password</label>
+          <input type="password" placeholder="••••••••" />
+        </div>
+        <div class="form-group">
+          <label>New Password</label>
+          <input type="password" placeholder="New password" />
+        </div>
+        <div class="form-group">
+          <label>Confirm New Password</label>
+          <input type="password" placeholder="Confirm password" />
+        </div>
+        <button class="btn btn-primary">Update Password</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY ADMIN PAGE -->
+  <div class="admin-page" id="page-gallery">
+    <div class="admin-page-header">
+      <h1>Gallery Management</h1>
+      <button class="btn btn-primary"><i class="fas fa-upload"></i> Upload Image</button>
+    </div>
+    <div class="gallery-admin-grid">
+      <div class="gallery-admin-item">
+        <img src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31?w=300&q=80" alt="" />
+        <div class="gai-actions"><button class="action-btn delete"><i class="fas fa-trash"></i></button></div>
+      </div>
+      <div class="gallery-admin-item">
+        <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=300&q=80" alt="" />
+        <div class="gai-actions"><button class="action-btn delete"><i class="fas fa-trash"></i></button></div>
+      </div>
+      <div class="gallery-admin-item">
+        <img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=300&q=80" alt="" />
+        <div class="gai-actions"><button class="action-btn delete"><i class="fas fa-trash"></i></button></div>
+      </div>
+      <div class="gallery-admin-item">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=300&q=80" alt="" />
+        <div class="gai-actions"><button class="action-btn delete"><i class="fas fa-trash"></i></button></div>
+      </div>
+      <div class="gallery-admin-item upload-placeholder">
+        <i class="fas fa-plus"></i>
+        <span>Add Photo</span>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end admin-main -->
+
+<script src="script.js"></script>
+</body>
+</html>
